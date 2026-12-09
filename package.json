@@ -1,0 +1,33 @@
+{
+  "name": "checkpoint-typescript-fundamentals",
+  "version": "1.0.0",
+  "description": "Slack bot built with TypeScript and Bolt: /hello command and channel message logging",
+  "main": "dist/bot.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/bot.js",
+    "dev": "tsx watch src/bot.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test \"src/**/*.test.ts\""
+  },
+  "keywords": [
+    "slack",
+    "bot",
+    "bolt",
+    "typescript"
+  ],
+  "author": "Hakim Athamnia",
+  "license": "MIT",
+  "dependencies": {
+    "@slack/bolt": "^5.2.0",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
