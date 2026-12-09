@@ -1,0 +1,36 @@
+{
+  "display_information": {
+    "name": "Checkpoint Bot",
+    "description": "Answers /hello and logs channel messages"
+  },
+  "features": {
+    "bot_user": {
+      "display_name": "checkpoint-bot",
+      "always_online": true
+    },
+    "slash_commands": [
+      {
+        "command": "/hello",
+        "description": "Say hello to the bot",
+        "usage_hint": "[name]",
+        "should_escape": false
+      }
+    ]
+  },
+  "oauth_config": {
+    "scopes": {
+      "bot": ["chat:write", "channels:history", "commands"]
+    }
+  },
+  "settings": {
+    "event_subscriptions": {
+      "bot_events": ["message.channels"]
+    },
+    "interactivity": {
+      "is_enabled": false
+    },
+    "org_deploy_enabled": false,
+    "socket_mode_enabled": true,
+    "token_rotation_enabled": false
+  }
+}
